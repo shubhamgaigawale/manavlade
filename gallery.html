@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manav Lade | Photo Gallery</title>
+    <meta
+      name="description"
+      content="Photo gallery portfolio for Manav Lade."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html">ML</a>
+      <nav class="nav">
+        <a href="index.html#about">About</a>
+        <a href="index.html#work">Work</a>
+        <a href="index.html#journey">Journey</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="gallery-page">
+      <section class="gallery-hero">
+        <div class="section-heading reveal visible">
+          <p class="eyebrow">Photo Gallery</p>
+          <h1 class="gallery-title">
+            A living wall of frames, moments, stage light, and movement.
+          </h1>
+          <p class="hero-text">
+            Add your images inside <code>assets/galary/</code> as
+            <code>1.jpg</code>, <code>2.jpg</code>, <code>3.jpg</code> and so
+            on. This page will automatically load them.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="index.html">Back to Home</a>
+            <a
+              class="button button-secondary"
+              href="https://www.instagram.com/mnvlade?igsh=em1ld2Y4YW5sbGZo"
+              target="_blank"
+              rel="noreferrer"
+              >Instagram</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-grid-section">
+        <div id="gallery-grid" class="auto-gallery"></div>
+        <p id="gallery-status" class="gallery-status">
+          Loading images from <code>assets/galary/</code>...
+        </p>
+      </section>
+    </main>
+
+    <script src="gallery.js"></script>
+  </body>
+</html>
